@@ -33,7 +33,7 @@ Deste modo, o resultado será uma tela com um ou vários pontos de paradas refer
 
 Com o mouse é possível aumentar e diminuir o zoom com o scroll, ou ainda, utilizar os botões presentes no canto inferior direito da tela, que também permite navegar pelo mapa ao clicar e arrastar.
 
-
+https://github.com/user-attachments/assets/1857c90e-c08e-41b6-a3f7-20309d5a80b5
 
 
 # 📝Conclusão da Sprint
