@@ -50,4 +50,4 @@ Também foi realizado a definição de filtros por pessoa, dispositivo e interva
 
 
 # 📉Burndown 
-[Acesse aqui para saber mais](https)
+[Acesse aqui para saber mais]
