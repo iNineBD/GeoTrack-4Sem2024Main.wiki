@@ -19,7 +19,7 @@ Por fim, desenvolver um ambiente de armazenamento e consulta de dados de geoloca
 ## Modelo Lógico 
 ![image](https://github.com/user-attachments/assets/c7eefc48-5cdb-469b-abc5-3327700aa672)
 
-
+# 📲 Funcionalidade
 ## 📌 Ponto de Parada
 São considerados pontos de parada, o período em que um dispositivo permanece em uma mesma área por mais de 15 min, os mesmos são representados por "gotas".
 
