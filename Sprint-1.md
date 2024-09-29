@@ -41,4 +41,8 @@ Também foi realizado a definição de filtros por pessoa, dispositivo e interva
 
 
 # 📉Burndown 
-[Acesse aqui para saber mais]
+
+![Captura de tela de 2024-09-29 02-08-01](https://github.com/user-attachments/assets/e10cf705-358c-4a7f-a4d6-57d7ad7c8014)
+
+
+
