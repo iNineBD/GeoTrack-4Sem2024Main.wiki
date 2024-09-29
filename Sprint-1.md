@@ -16,8 +16,7 @@ Por fim, desenvolver um ambiente de armazenamento e consulta de dados de geoloca
 ## Modelo Lógico
 ![image](https://github.com/user-attachments/assets/f13235f0-143e-4e3e-bd20-4608398a83b3)
 
-# 📲 Funcionalidade
-## 📌 Ponto de Parada
+# 📌 Ponto de Parada
 São considerados pontos de parada, o período em que um dispositivo permanece em uma mesma área por mais de 15 min, os mesmos são representados por "gotas".
 
 Iniciando a aplicação, o usuário é recebido por uma tela de apresentação que contem um mapa e uma aba na lateral esquerda, que ao clicar, exibe a opção de "Home" e "Filtrar". Ao selecionar "Filtrar" é possível iniciar as seguintes consultas:
@@ -30,8 +29,7 @@ Deste modo, o resultado será uma tela com um ou vários pontos de paradas refer
 
 Com o mouse é possível aumentar e diminuir o zoom com o scroll, ou ainda, utilizar os botões presentes no canto inferior direito da tela, que também permite navegar pelo mapa ao clicar e arrastar.
 
-https://github.com/user-attachments/assets/1857c90e-c08e-41b6-a3f7-20309d5a80b5
-
+https://github.com/user-attachments/assets/4128487b-0f7e-4f38-b1b4-d9d4b1c8c134
 
 # 📝Conclusão da Sprint
 
