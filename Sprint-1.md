@@ -13,11 +13,8 @@ Por fim, desenvolver um ambiente de armazenamento e consulta de dados de geoloca
 
 # Diagrama de Entidade de Relacionamento (DER)
 
-## Modelo Diagrama Oracle SQL Developer
+## Modelo Lógico
 ![image](https://github.com/user-attachments/assets/f13235f0-143e-4e3e-bd20-4608398a83b3)
-
-## Modelo Lógico 
-![image](https://github.com/user-attachments/assets/c7eefc48-5cdb-469b-abc5-3327700aa672)
 
 # 📲 Funcionalidade
 ## 📌 Ponto de Parada
