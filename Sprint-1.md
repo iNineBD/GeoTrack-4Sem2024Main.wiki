@@ -5,8 +5,7 @@
 Desenvolver interações com o mapa, contendo as funções de arrastar e ampliar, para navegar com facilidade pela área geográfica de interesse e ter uma visão detalhada dos dados plotados no mapa. Além disso, aplicar uma visão clara da geolocalização a partir do uso de marcadores, exibindo os pontos de localização no mapa, representando as paradas nos trajetos coletados.
 
 Definição de filtros, sendo eles:
-- Por pessoa através de uma lista, obtendo os seus respectivos dispositivos;
-- Por dispositivo através de uma lista;
+- Por pessoa, através de uma lista de nomes, obtendo os seus respectivos dispositivos;
 - Por intervalo de tempo, utilizando um calendário, para trazer os resultados restritos ao período selecionado.
  
 Por fim, desenvolver um ambiente de armazenamento e consulta de dados de geolocalização, gerados por IOTS, de maneira rápida e confiável.
@@ -16,8 +15,8 @@ Por fim, desenvolver um ambiente de armazenamento e consulta de dados de geoloca
 ## Modelo Lógico
 ![image](https://github.com/user-attachments/assets/f13235f0-143e-4e3e-bd20-4608398a83b3)
 
-# 📌 Ponto de Parada
-São considerados pontos de parada, o período em que um dispositivo permanece em uma mesma área por mais de 15 min, os mesmos são representados por "gotas".
+# 📌 Pontos de Parada
+São considerados pontos de parada, o período em que um dispositivo permanece em uma mesma área por mais de 15 min, os mesmos são representados por "Marcadores".
 
 Iniciando a aplicação, o usuário é recebido por uma tela de apresentação que contem um mapa e uma aba na lateral esquerda, que ao clicar, exibe a opção de "Home" e "Filtrar". Ao selecionar "Filtrar" é possível iniciar as seguintes consultas:
 - Usuários
@@ -27,13 +26,11 @@ Iniciando a aplicação, o usuário é recebido por uma tela de apresentação q
 Para visualizar as paradas de uma pessoa, o usuário deve selecionar o "Usuário" clicando em cima do nome desejado, a partir dessa busca, o nome escolhido pode ter um ou mais dispositivo, desta forma, deve-se escolher um dispositivo para seguir a consulta clicando no campo "Dispositivo" e selecionando. Em seguida, inserir o período de tempo em que deseja visualizar, clicando em uma data de inicio e uma de fim no calendário. Para finalizar, basta clicar "Consultar". 
 Deste modo, o resultado será uma tela com um ou vários pontos de paradas referentes a uma pessoa, um dispositivo, em um certo intervalo de tempo. 
 
-Com o mouse é possível aumentar e diminuir o zoom com o scroll, ou ainda, utilizar os botões presentes no canto inferior direito da tela, que também permite navegar pelo mapa ao clicar e arrastar.
-
 https://github.com/user-attachments/assets/4128487b-0f7e-4f38-b1b4-d9d4b1c8c134
 
 # 📝Conclusão da Sprint
 
-Ao término desta sprint, atingimos todos os objetivos estabelecidos. Implementamos com sucesso as interações com o mapa, garantindo a execução das funções de arrastar, ampliar e uma visualização clara da geolocalização utilizando marcadores, para exibir os ponto de parada no trajeto. 
+Ao término desta sprint, atingimos todos os objetivos estabelecidos. Implementamos com sucesso as interações com o mapa, garantindo a execução das funções de arrastar, ampliar e uma visualização clara da geolocalização utilizando marcadores, para exibir os pontos de parada no trajeto. 
 
 Também foi realizado a definição de filtros por pessoa, dispositivo e intervalo de tempo. Além disso, foi iniciada a estruturação do banco de dados relacional em nuvem.
 
@@ -41,6 +38,3 @@ Também foi realizado a definição de filtros por pessoa, dispositivo e interva
 # 📉Burndown 
 
 ![Captura de tela de 2024-09-29 02-08-01](https://github.com/user-attachments/assets/e10cf705-358c-4a7f-a4d6-57d7ad7c8014)
-
-
-
