@@ -13,7 +13,7 @@ Por fim, desenvolver um ambiente de armazenamento e consulta de dados de geoloca
 # Diagrama de Entidade de Relacionamento (DER)
 
 ## Modelo Lógico
-![image](https://github.com/user-attachments/assets/f13235f0-143e-4e3e-bd20-4608398a83b3)
+![image](https://github.com/user-attachments/assets/6d7e7633-f4f6-4bcb-a950-f102dd1ed074)
 
 # 📌 Pontos de Parada
 São considerados pontos de parada, o período em que um dispositivo permanece em uma mesma área por mais de 15 min, os mesmos são representados por "Marcadores".
