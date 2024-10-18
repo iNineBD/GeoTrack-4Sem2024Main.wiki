@@ -16,6 +16,11 @@ A funcionalidade de busca por regiões, permite ao usuário selecionar ou desenh
 
 Assim como na busca de pontos simples, o usuário seleciona um "Usuário", "Dispositivo" e um "Período" para a consulta. Ao clicar em "Consultar", o resultado exibido no mapa será focado nos pontos de parada dentro da região delimitada, considerando o dispositivo e o intervalo de tempo escolhidos.
 
+XXX
+
+# 📌 Google Maps SDK
+
+XXX
 
 XXX
 
