@@ -37,4 +37,4 @@ Além disso, a busca com filtros por pessoa, dispositivo e período foi integrad
 
 # 📉Burndown 
 
-XXX
+![image](https://github.com/user-attachments/assets/9d1c8193-a015-47de-bab9-bcf6322a6e25)
