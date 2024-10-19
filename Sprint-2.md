@@ -1,4 +1,4 @@
-<h1 align="center">🚨Sprint 2 - XX/XX/XXXX a 20/10/2024</h1>
+<h1 align="center">🚨Sprint 2 - 30/09/2024 a 20/10/2024</h1>
 
 # 🎯Objetivos da Sprint
 
@@ -9,6 +9,7 @@ Essas melhorias aumentam a precisão e a conveniência na visualização e no ge
 # Diagrama de Entidade de Relacionamento (DER)
 
 ## Modelo Lógico
+
 ![image](https://github.com/user-attachments/assets/b4e7b0d4-e4cc-4a37-974c-fa8ae1682063)
 
 # 📌 Sessões geográficas
