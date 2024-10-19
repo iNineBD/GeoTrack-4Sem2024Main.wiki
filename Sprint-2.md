@@ -18,11 +18,15 @@ Assim como na busca de pontos simples, o usuário seleciona um "Usuário", "Disp
 
 XXX
 
-# 📌 Google Maps SDK
+# 📌 Google Maps
 
-XXX
+Incluir os recursos do Google Maps trouxe diversas vantagens, como maior precisão nas representações geográficas, atualizações em tempo real dos mapas, e uma experiência de navegação mais familiar e fluida para os usuários.
 
-XXX
+Além disso, o Google Maps oferece recursos avançados, como diferentes camadas de visualização (satélite, street view), que tornam a interação com os dados de geolocalização mais rica e informativa.
+
+Com isso, os usuários podem explorar e consultar os pontos de parada de maneira ainda mais eficiente.
+
+![image](https://github.com/user-attachments/assets/01f20c9b-7666-4cd7-abea-c7a2fb9cc145)
 
 # 📝Conclusão da Sprint
 
