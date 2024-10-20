@@ -1,6 +1,6 @@
 <h1 align="center">🚨Sprint 2 - 30/09/2024 a 20/10/2024</h1>
 
-# 🎯Objetivos da Sprint
+# 🎯 Objetivos da Sprint
 
 Na **Sprint 2**, o foco foi na refatoração da interface gráfica para aprimorar a usabilidade, proporcionando uma experiência mais fluida e intuitiva ao usuário. Além disso, foi implementada uma nova funcionalidade de busca de pontos de localização por região, onde o usuário pode selecionar uma área específica no mapa, salvar essa área e realizar buscas de pontos dentro dela.
 
