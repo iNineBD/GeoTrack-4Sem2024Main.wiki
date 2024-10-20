@@ -28,6 +28,15 @@ Assim, a experiência do usuário foi otimizada, tornando o processo de consulta
 
 ![image](https://github.com/user-attachments/assets/aefcbdb6-91ba-4333-bda1-2e0d92207ffe)
 
+# 📌 Múltiplos usuários
+
+A busca por pontos de parada simples foi aprimorada, permitindo que os usuários filtrem por múltiplos usuários simultaneamente. Essa melhoria torna a consulta mais flexível e robusta, possibilitando uma análise mais abrangente dos dados de geolocalização.
+
+Com a opção de selecionar vários usuários, é mais fácil para os usuários compararem e visualizarem os pontos de parada em diferentes trajetos, enriquecendo a experiência de uso e a eficiência das consultas.
+
+
+![image](https://github.com/user-attachments/assets/3596bcaf-23de-42d2-9682-e6536a2986d1)
+
 # 📌 Google Maps
 
 Incluir os recursos do Google Maps trouxeram diversas vantagens, como maior precisão nas representações geográficas, atualizações em tempo real dos mapas, e uma experiência de navegação mais familiar e fluida para os usuários.
