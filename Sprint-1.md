@@ -1,6 +1,6 @@
 <h1 align="center">🚨Sprint 1 - 09/09/2024 a 29/09/2024</h1>
 
-# 🎯Objetivos da Sprint
+# 🎯 Objetivos da Sprint
 
 Desenvolver interações com o mapa, contendo as funções de arrastar e ampliar, para navegar com facilidade pela área geográfica de interesse e ter uma visão detalhada dos dados plotados no mapa. Além disso, aplicar uma visão clara da geolocalização a partir do uso de marcadores, exibindo os pontos de localização no mapa, representando as paradas nos trajetos coletados.
 
