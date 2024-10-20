@@ -19,6 +19,14 @@ Assim como na busca de pontos simples, o usuário seleciona um "Usuário", "Disp
 
 https://github.com/user-attachments/assets/b579fb93-4def-4e32-a488-bc8f52f933be
 
+# 📌 Filtros rápidos
+
+Foram implementados filtros rápidos que facilitam a busca de pontos de parada com base em períodos pré-definidos. Essa funcionalidade proporciona uma maneira ágil e eficiente para os usuários acessarem dados históricos, permitindo análises mais rápidas e direcionadas de suas geolocalizações, sem a necessidade de selecionar manualmente as datas.
+
+Assim, a experiência do usuário foi otimizada, tornando o processo de consulta mais dinâmico e intuitivo.
+
+![image](https://github.com/user-attachments/assets/aefcbdb6-91ba-4333-bda1-2e0d92207ffe)
+
 # 📌 Google Maps
 
 Incluir os recursos do Google Maps trouxe diversas vantagens, como maior precisão nas representações geográficas, atualizações em tempo real dos mapas, e uma experiência de navegação mais familiar e fluida para os usuários.
