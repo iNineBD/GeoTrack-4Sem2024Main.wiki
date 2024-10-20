@@ -29,7 +29,7 @@ Assim, a experiência do usuário foi otimizada, tornando o processo de consulta
 
 # 📌 Google Maps
 
-Incluir os recursos do Google Maps trouxe diversas vantagens, como maior precisão nas representações geográficas, atualizações em tempo real dos mapas, e uma experiência de navegação mais familiar e fluida para os usuários.
+Incluir os recursos do Google Maps trouxeram diversas vantagens, como maior precisão nas representações geográficas, atualizações em tempo real dos mapas, e uma experiência de navegação mais familiar e fluida para os usuários.
 
 Além disso, o Google Maps oferece recursos avançados, como diferentes camadas de visualização (satélite, street view), que tornam a interação com os dados de geolocalização mais rica e informativa.
 
