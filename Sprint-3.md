@@ -22,6 +22,7 @@ Na **Sprint 3** para melhoria da segurança e visualização do sistema, é pret
 
 # 📝Conclusão da Sprint
 
-Ao término desta sprint, atingimos todos os objetivos estabelecidos. Implementamos com sucesso os relatórios, os mesmos possuem apresentação rápida e intuitiva de dados importantes para aplicação. Foi adicionado a função de cadastro e login
+Ao término desta sprint, atingimos todos os objetivos estabelecidos. Implementamos com sucesso os relatórios, os mesmos possuem apresentação rápida e intuitiva de dados importantes para aplicação. Foi adicionado a função de cadastro e login, possibilitando a criação e autenticação do usuario no momento do acesso. 
+Afim de melhorar a visualização do sistema, Implementamos o modo escuro na aplicação para melhorar a experiência dos nossos usuários.
 
 # 📉Burndown 
