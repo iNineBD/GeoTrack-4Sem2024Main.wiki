@@ -2,8 +2,9 @@
 
 # 🎯 Objetivos da Sprint
 
-Na **Sprint 3** para melhoria da segurança e visualização do sistema, é pretendido a criação da funcionalidade de login e cadastro do usuário a partir de uma tela amigável e de fácil usabilidade, a exibição de relatórios contendo algumas métricas relevantes para o usuário, e a implementação do sistema no modo dark.
+Na Sprint 3, o foco esteve na melhoria da segurança e da experiência visual do sistema, com três entregas principais voltadas para a usabilidade e personalização da aplicação. Foi desenvolvida uma interface para login e cadastro, projetada para ser intuitiva e reforçar a segurança no acesso ao sistema. Além disso, foi criada uma seção de relatórios de métricas que permite aos usuários visualizarem dados relevantes. Para aprimorar a experiência visual, foi implementado o modo escuro, proporcionando conforto visual, uma estética moderna e economia de bateria em dispositivos móveis.
 
+Essas melhorias reforçam a segurança, a usabilidade e a eficiência da aplicação, aproximando-nos cada vez mais da meta de fornecer uma solução de gestão automatizada de dados de geolocalização que simplifique as operações.
 
 # Diagrama de Entidade de Relacionamento (DER)
 
@@ -11,18 +12,21 @@ Na **Sprint 3** para melhoria da segurança e visualização do sistema, é pret
 ![image](https://github.com/user-attachments/assets/6d7e7633-f4f6-4bcb-a950-f102dd1ed074)
 
 # 📌 Login e Cadastro
-
+Implementamos uma nova interface para login e cadastro de usuários, projetada com uma abordagem amigável e intuitiva. Este recurso visa garantir uma experiência de fácil navegação e, ao mesmo tempo, reforçar a segurança no acesso ao sistema, promovendo o controle de autenticação de forma acessível e segura.
 
 # 📌 Relatórios
-
+Criamos uma seção dedicada à visualização de relatórios, permitindo que o usuário acesse métricas relevantes com clareza e precisão. Essas métricas foram definidas para fornecer insights valiosos e acompanhar o desempenho das operações em tempo real, alinhando-se ao objetivo de automatizar e agilizar o gerenciamento de dados de geolocalização.
 
 # 📌 Modo Dark
-
+Para aprimorar a experiência visual, implementamos o modo escuro no sistema. Esta funcionalidade foi desenvolvida para proporcionar conforto visual aos usuários, especialmente durante o uso prolongado ou em ambientes com pouca iluminação, além de oferecer uma alternativa estética moderna.
 
 
 # 📝Conclusão da Sprint
 
-Ao término desta sprint, atingimos todos os objetivos estabelecidos. Implementamos com sucesso os relatórios, os mesmos possuem apresentação rápida e intuitiva de dados importantes para aplicação. Foi adicionado a função de cadastro e login, possibilitando a criação e autenticação do usuario no momento do acesso. 
-Afim de melhorar a visualização do sistema, Implementamos o modo escuro na aplicação para melhorar a experiência dos nossos usuários.
+Concluímos com sucesso todas as funcionalidades planejadas para esta fase do projeto, entregando uma solução robusta e eficiente que atende aos requisitos de automação na gestão e configuração de dados de geolocalização.
+
+Com as novas funcionalidades de login e cadastro seguro, relatórios detalhados de métricas relevantes e o modo escuro, o sistema agora oferece uma experiência mais intuitiva e personalizada para os usuários. Essas melhorias permitem à empresa agilizar suas operações de monitoramento e rastreamento em tempo real, garantindo a integridade, consistência e segurança dos dados.
+
+O projeto agora está totalmente funcional e pronto para impulsionar a eficiência das operações com maior controle e flexibilidade, proporcionando à equipe uma ferramenta poderosa e moderna para gestão de dados de geolocalização.
 
 # 📉Burndown 
