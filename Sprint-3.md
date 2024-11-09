@@ -36,10 +36,10 @@ O projeto agora está totalmente funcional e pronto para impulsionar a eficiênc
 # 📅 Para próxima Sprint
 Para **Sprint 4** propomos o desenvolvimento de duas funcionalidades: 
 
-** Plotagem de trajetos:** Permite visualizar os caminhos percorridos por pessoas no mapa, com base em filtros com dispositivo, pessoa e período. O trajeto é exibido como uma linha no mapa. A visualização é dinâmica e com uma interface simples e intuitiva, facilitando a navegação. Ideal para monitoramento e análise de movimentações.
+* **Plotagem de trajetos:** Permite visualizar os caminhos percorridos por pessoas no mapa, com base em filtros com dispositivo, pessoa e período. O trajeto é exibido como uma linha no mapa. A visualização é dinâmica e com uma interface simples e intuitiva, facilitando a navegação. Ideal para monitoramento e análise de movimentações.
 
 
-**Consulta por seções geográficas:** Permite ao usuário filtrar dispositivos IoT com base em áreas geográficas específicas, previamente cadastradas no sistema. O usuário pode selecionar uma seção geográfica e visualizar todos os dispositivos presentes nessa área. A interface é intuitiva, permitindo uma busca rápida. Ideal para monitoramento localizado de dispositivos IoT.
+* **Consulta por seções geográficas:** Permite ao usuário filtrar dispositivos IoT com base em áreas geográficas específicas, previamente cadastradas no sistema. O usuário pode selecionar uma seção geográfica e visualizar todos os dispositivos presentes nessa área. A interface é intuitiva, permitindo uma busca rápida. Ideal para monitoramento localizado de dispositivos IoT.
 
 # 📉 Burndown 
 
