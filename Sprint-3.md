@@ -38,7 +38,7 @@ Para **Sprint 4** propomos o desenvolvimento de duas funcionalidades: uma para *
 
 # 📉Burndown 
 
-![Captura de tela de 2024-11-09 16-09-34](https://github.com/user-attachments/assets/484f5227-fae2-42d9-ac22-b442f7626cf6)
+![Sprint-3](https://github.com/user-attachments/assets/79989bcf-44c3-49da-941e-7c226ccb8954)
 
 
 
