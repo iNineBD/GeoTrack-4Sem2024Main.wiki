@@ -24,7 +24,7 @@ Criamos uma seção dedicada à visualização de relatórios, permitindo que o 
 Para aprimorar a experiência visual, implementamos o modo escuro no sistema. Esta funcionalidade foi desenvolvida para proporcionar conforto visual aos usuários, especialmente durante o uso prolongado ou em ambientes com pouca iluminação, além de oferecer uma alternativa estética moderna.
 
 
-# 📝Conclusão da Sprint
+# 📝 Conclusão da Sprint
 
 Concluímos com sucesso todas as funcionalidades planejadas para esta fase do projeto, entregando uma solução robusta e eficiente que atende aos requisitos de automação na gestão e configuração de dados de geolocalização.
 
@@ -33,10 +33,15 @@ Com as novas funcionalidades de login e cadastro seguro, relatórios detalhados 
 O projeto agora está totalmente funcional e pronto para impulsionar a eficiência das operações com maior controle e flexibilidade, proporcionando à equipe uma ferramenta poderosa e moderna para gestão de dados de geolocalização.
 
 
-# 📅Para próxima Sprint
-Para **Sprint 4** propomos o desenvolvimento de duas funcionalidades: uma para **visualizar rotas** de objetos no mapa com filtros personalizados, facilitando o acompanhamento dos movimentos; e outra para **buscar dispositivos** ***IoT*** em áreas geográficas específicas, permitindo ao usuário localizar dispositivos em tempo real em seções definidas, otimizando a gestão de recursos.
+# 📅 Para próxima Sprint
+Para **Sprint 4** propomos o desenvolvimento de duas funcionalidades: 
 
-# 📉Burndown 
+** Plotagem de trajetos:** Permite visualizar os caminhos percorridos por pessoas no mapa, com base em filtros com dispositivo, pessoa e período. O trajeto é exibido como uma linha no mapa. A visualização é dinâmica e com uma interface simples e intuitiva, facilitando a navegação. Ideal para monitoramento e análise de movimentações.
+
+
+**Consulta por seções geográficas:** Permite ao usuário filtrar dispositivos IoT com base em áreas geográficas específicas, previamente cadastradas no sistema. O usuário pode selecionar uma seção geográfica e visualizar todos os dispositivos presentes nessa área. A interface é intuitiva, permitindo uma busca rápida. Ideal para monitoramento localizado de dispositivos IoT.
+
+# 📉 Burndown 
 
 ![Sprint-3](https://github.com/user-attachments/assets/79989bcf-44c3-49da-941e-7c226ccb8954)
 
