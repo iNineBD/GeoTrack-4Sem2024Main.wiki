@@ -37,3 +37,8 @@ O projeto agora está totalmente funcional e pronto para impulsionar a eficiênc
 Para **Sprint 4** propomos o desenvolvimento de duas funcionalidades: uma para **visualizar rotas** de objetos no mapa com filtros personalizados, facilitando o acompanhamento dos movimentos; e outra para **buscar dispositivos** ***IoT*** em áreas geográficas específicas, permitindo ao usuário localizar dispositivos em tempo real em seções definidas, otimizando a gestão de recursos.
 
 # 📉Burndown 
+
+![Captura de tela de 2024-11-09 16-09-34](https://github.com/user-attachments/assets/484f5227-fae2-42d9-ac22-b442f7626cf6)
+
+
+
