@@ -11,8 +11,7 @@ Essas melhorias reforçam a segurança, a usabilidade e a eficiência da aplica�
 # Diagrama de Entidade de Relacionamento (DER)
 
 ## Modelo Lógico
-![image](https://github.com/user-attachments/assets/6d7e7633-f4f6-4bcb-a950-f102dd1ed074)
-
+![image](https://github.com/user-attachments/assets/d9a5d903-d6b4-4e24-996d-720f31157206)
 
 # 📌 Login e Cadastro
 Implementamos uma nova interface para login e cadastro de usuários, projetada com uma abordagem amigável e intuitiva. Este recurso visa garantir uma experiência de fácil navegação e, ao mesmo tempo, reforçar a segurança no acesso ao sistema, promovendo o controle de autenticação de forma acessível e segura.
