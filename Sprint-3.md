@@ -16,12 +16,17 @@ Essas melhorias reforçam a segurança, a usabilidade e a eficiência da aplica�
 # 📌 Login e Cadastro
 Implementamos uma nova interface para login e cadastro de usuários, projetada com uma abordagem amigável e intuitiva. Este recurso visa garantir uma experiência de fácil navegação e, ao mesmo tempo, reforçar a segurança no acesso ao sistema, promovendo o controle de autenticação de forma acessível e segura.
 
+https://github.com/user-attachments/assets/05a58f73-cfc3-4bf2-9a53-5933d493bd7f
+
 # 📌 Relatórios
 Criamos uma seção dedicada à visualização de relatórios, permitindo que o usuário acesse métricas relevantes com clareza e precisão. Essas métricas foram definidas para fornecer insights valiosos e acompanhar o desempenho das operações em tempo real, alinhando-se ao objetivo de automatizar e agilizar o gerenciamento de dados de geolocalização.
+
+https://github.com/user-attachments/assets/0564a780-80b7-4986-8577-b29f1c2aff6e
 
 # 📌 Modo Escuro
 Para aprimorar a experiência visual, implementamos o modo escuro no sistema. Esta funcionalidade foi desenvolvida para proporcionar conforto visual aos usuários, especialmente durante o uso prolongado ou em ambientes com pouca iluminação, além de oferecer uma alternativa estética moderna.
 
+https://github.com/user-attachments/assets/5b43a7f7-bac8-477c-847d-13c51ed2d0e1
 
 # 📝 Conclusão da Sprint
 
