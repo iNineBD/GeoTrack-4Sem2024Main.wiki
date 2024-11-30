@@ -20,9 +20,13 @@ Complementando essa funcionalidade, o player interativo adiciona uma dimensão d
 
 A combinação de rotas e player interativo transforma a gestão de dados geográficos em uma experiência poderosa, moderna e acessível.
 
+Uploading tinywow_tinywow_tinywow_2024-11-30 17-42-03_70385152_70385258_70385393.mp4…
+
 # 📌 Relatório Usuarios dentro de Sessões
 
 O relatório de usuários dentro de sessões é uma ferramenta fundamental para análises detalhadas em sistemas que utilizam dados geográficos. Ele permite identificar e visualizar quais usuários contém localizações dentro de regiões específicas.
+
+https://github.com/user-attachments/assets/5d79f5da-d229-440e-b2fa-eac4e131b61c
 
 # 📝 Conclusão da Sprint
 
