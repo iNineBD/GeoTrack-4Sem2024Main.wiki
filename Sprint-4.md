@@ -10,6 +10,8 @@ Essas melhorias fortalecem a eficiência, a interatividade e a capacidade analí
 
 ## Modelo Lógico
 
+![WhatsApp Image 2024-11-30 at 16 35 38](https://github.com/user-attachments/assets/d25bdfc3-4998-452d-bd21-4875903a7630)
+
 # 📌 Rotas
 
 # 📌 Relatório Usuarios dentro de Sessões
