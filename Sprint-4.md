@@ -14,7 +14,15 @@ Essas melhorias fortalecem a eficiência, a interatividade e a capacidade analí
 
 # 📌 Rotas
 
+As rotas desempenham um papel essencial na visualização e análise de dados geográficos, permitindo uma compreensão clara e organizada de trajetos e deslocamentos. Elas facilitam a análise espacial e o monitoramento em tempo real, tornando-se indispensáveis em aplicações que envolvem logística, rastreamento e gestão de zonas geográficas.
+
+Complementando essa funcionalidade, o player interativo adiciona uma dimensão dinâmica à análise de rotas. Ele permite simular e manipular o movimento ao longo de trajetos, tornando a navegação mais intuitiva e detalhada. Com o player, os usuários podem explorar deslocamentos em diferentes momentos, pausar em pontos específicos, mudar a velocidade de progressão. Essa funcionalidade aprimora a interatividade do sistema e proporciona insights valiosos, além de ser uma ferramenta prática para simulações e treinamento.
+
+A combinação de rotas e player interativo transforma a gestão de dados geográficos em uma experiência poderosa, moderna e acessível.
+
 # 📌 Relatório Usuarios dentro de Sessões
+
+O relatório de usuários dentro de sessões é uma ferramenta fundamental para análises detalhadas em sistemas que utilizam dados geográficos. Ele permite identificar e visualizar quais usuários contém localizações dentro de regiões específicas.
 
 # 📝 Conclusão da Sprint
 
