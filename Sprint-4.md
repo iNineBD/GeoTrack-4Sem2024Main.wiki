@@ -2,9 +2,9 @@
 
 # 🎯 Objetivos da Sprint
 
-Na Sprint 4, o foco esteve na implementação de funcionalidades que aprimoram o desempenho, a interatividade e entendimento da aplicação, com três entregas principais voltadas para a navegação e análise de dados. Foi implementado o sistema de rotas otimizadas, projetado para oferecer alto desempenho no cálculo e visualização de trajetos. Além disso, foi adicionado um player interativo, permitindo que os usuários naveguem dinamicamente pelas rotas selecionadas. Por fim, foi criado um relatório detalhado que apresenta quais usuários pertencem a zonas geográficas específicas, facilitando a análise e gestão dessas áreas.
+Na Sprint 4, o foco esteve na implementação de funcionalidades que aprimoram o desempenho, a interatividade e entendimento da aplicação, com três entregas principais voltadas para a navegação e análise de dados. Foi implementado o sistema de rotas, projetado para oferecer alto desempenho no cálculo e visualização de trajetos, foi implementado um player interativo, permitindo que os usuários naveguem dinamicamente pelas rotas selecionadas. Além disso, foi criado um relatório detalhado que apresenta quais usuários pertencem a zonas geográficas específicas, facilitando a análise e gestão dessas áreas. Além disso, foi adicionado a parte de manual do usuário a partir de infos distribuídos durante a aplicação. 
 
-Essas melhorias fortalecem a eficiência, a interatividade e a capacidade analítica da aplicação, avançando em direção à meta de oferecer uma solução completa para a gestão de dados geolocalizados.
+Essas melhorias fortalecem a eficiência, a interatividade e a capacidade analítica da aplicação, avançando em direção à meta de oferecer uma solução completa para a gestão de dados geolocalizações.
 
 # Diagrama de Entidade de Relacionamento (DER)
 
@@ -22,13 +22,15 @@ A combinação de rotas e player interativo transforma a gestão de dados geogr�
 
 https://github.com/user-attachments/assets/c8cac9f0-a0e4-436a-a127-563b083f6042
 
-# 📌 Relatório Usuarios dentro de Sessões
+# 📌 Relatório Usuários dentro de Sessões
 
 O relatório de usuários dentro de sessões é uma ferramenta fundamental para análises detalhadas em sistemas que utilizam dados geográficos. Ele permite identificar e visualizar quais usuários contém localizações dentro de regiões específicas.
 
-https://github.com/user-attachments/assets/e4d270b9-e495-4ec5-bde7-5e7ac11558a3
 
-# 📌 Rotas
+# 📌 Manual do Usuário (infos)
+Os ícones presentes nas telas, de acordo com cada funcionalidade, oferecem um detalhamento sobre como utilizá-las, para que servem e quais resultados podem ser esperados. Dessa forma, o usuário poderá desfrutar de uma experiência mais clara e objetiva ao manusear a aplicação.
+
+
 
 # 📝 Conclusão da Sprint
 
