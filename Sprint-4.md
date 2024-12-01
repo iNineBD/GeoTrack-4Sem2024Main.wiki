@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/5847a5a9-3f5a-4bd7-88ac-0faf3b3db03e
 # 📌 Manual do Usuário (infos)
 Os ícones presentes nas telas, de acordo com cada funcionalidade, oferecem um detalhamento sobre como utilizá-las, para que servem e quais resultados podem ser esperados. Dessa forma, o usuário poderá desfrutar de uma experiência mais clara e objetiva ao manusear a aplicação.
 
-
+![Frame 21](https://github.com/user-attachments/assets/f1642032-c36c-4c95-93e2-ab7a66a77fd3)
 
 # 📝 Conclusão da Sprint
 
