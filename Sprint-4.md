@@ -2,7 +2,7 @@
 
 # 🎯 Objetivos da Sprint
 
-Na Sprint 4, o foco esteve na implementação de funcionalidades que aprimoram o desempenho e a interatividade da aplicação, com três entregas principais voltadas para a navegação e análise de dados. Foi implementado o sistema de rotas otimizadas, projetado para oferecer alto desempenho no cálculo e visualização de trajetos. Além disso, foi adicionado um player interativo, permitindo que os usuários naveguem dinamicamente pelas rotas selecionadas. Por fim, foi criado um relatório detalhado que apresenta quais usuários pertencem a zonas geográficas específicas, facilitando a análise e gestão dessas áreas.
+Na Sprint 4, o foco esteve na implementação de funcionalidades que aprimoram o desempenho, a interatividade e entendimento da aplicação, com três entregas principais voltadas para a navegação e análise de dados. Foi implementado o sistema de rotas otimizadas, projetado para oferecer alto desempenho no cálculo e visualização de trajetos. Além disso, foi adicionado um player interativo, permitindo que os usuários naveguem dinamicamente pelas rotas selecionadas. Por fim, foi criado um relatório detalhado que apresenta quais usuários pertencem a zonas geográficas específicas, facilitando a análise e gestão dessas áreas.
 
 Essas melhorias fortalecem a eficiência, a interatividade e a capacidade analítica da aplicação, avançando em direção à meta de oferecer uma solução completa para a gestão de dados geolocalizados.
 
@@ -27,6 +27,8 @@ https://github.com/user-attachments/assets/c8cac9f0-a0e4-436a-a127-563b083f6042
 O relatório de usuários dentro de sessões é uma ferramenta fundamental para análises detalhadas em sistemas que utilizam dados geográficos. Ele permite identificar e visualizar quais usuários contém localizações dentro de regiões específicas.
 
 https://github.com/user-attachments/assets/e4d270b9-e495-4ec5-bde7-5e7ac11558a3
+
+# 📌 Rotas
 
 # 📝 Conclusão da Sprint
 
