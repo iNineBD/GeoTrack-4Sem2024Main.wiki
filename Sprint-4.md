@@ -27,6 +27,8 @@ https://github.com/user-attachments/assets/c8cac9f0-a0e4-436a-a127-563b083f6042
 O relatório de usuários dentro de sessões é uma ferramenta fundamental para análises detalhadas em sistemas que utilizam dados geográficos. Ele permite identificar e visualizar quais usuários contém localizações dentro de regiões específicas.
 
 
+https://github.com/user-attachments/assets/5847a5a9-3f5a-4bd7-88ac-0faf3b3db03e
+
 # 📌 Manual do Usuário (infos)
 Os ícones presentes nas telas, de acordo com cada funcionalidade, oferecem um detalhamento sobre como utilizá-las, para que servem e quais resultados podem ser esperados. Dessa forma, o usuário poderá desfrutar de uma experiência mais clara e objetiva ao manusear a aplicação.
 
