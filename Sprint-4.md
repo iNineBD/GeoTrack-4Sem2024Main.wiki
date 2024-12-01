@@ -34,4 +34,6 @@ Concluímos com sucesso todas as funcionalidades planejadas para esta fase do pr
 
 Com a implementação de rotas otimizadas, o player para navegação dinâmica pelas rotas e o relatório detalhado de usuários em zonas específicas, o sistema agora oferece maior precisão, interatividade e capacidade analítica. Essas melhorias permitem à empresa monitorar e gerenciar trajetos e zonas de forma mais ágil e estratégica, garantindo a eficiência e a confiabilidade das operações.
 
-# 📉 Burndown 
+# 📉 Burndown
+
+![Captura de tela de 2024-12-01 01-17-24](https://github.com/user-attachments/assets/1bdffe77-824e-4804-b43d-cb63e9c3c021)
