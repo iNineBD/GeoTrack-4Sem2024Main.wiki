@@ -1,5 +1,6 @@
 <h1 align="center">🚨Sprint 3 - 21/10/2024 a 10/11/2024</h1>
 
+![image](https://github.com/user-attachments/assets/b8defedf-843f-4230-bdf4-1035e4decb5c)
 
 # 🎯 Objetivos da Sprint
 
