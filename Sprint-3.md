@@ -1,7 +1,5 @@
 <h1 align="center">🚨Sprint 3 - 21/10/2024 a 10/11/2024</h1>
 
-![image](https://github.com/user-attachments/assets/b8defedf-843f-4230-bdf4-1035e4decb5c)
-
 # 🎯 Objetivos da Sprint
 
 Na **Sprint 3**, o foco esteve na melhoria da segurança e da experiência visual do sistema, com três entregas principais voltadas para a usabilidade e personalização da aplicação. Foi desenvolvida uma interface para login e cadastro, projetada para ser intuitiva e reforçar a segurança no acesso ao sistema. Além disso, foi criada uma seção de relatórios de métricas que permite aos usuários visualizarem dados relevantes. Para aprimorar a experiência visual, foi implementado o modo escuro, proporcionando conforto visual, uma estética moderna e economia de bateria em dispositivos móveis.
